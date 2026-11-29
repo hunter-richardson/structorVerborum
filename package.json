@@ -122,7 +122,7 @@
   },
   "dependencies": {
     "@enormora/fire-and-forget": "^0.0.4",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "vue-draggable-next": "^2.3.0"
   },
   "sideEffects": [
