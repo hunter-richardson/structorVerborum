@@ -108,7 +108,7 @@
     "vue": "^3.5.47",
     "vue-facing-decorator": "^4.0.1",
     "vue-router": "^5.7.1",
-    "vue-tsc": "^3.4.1",
+    "vue-tsc": "^3.4.2",
     "vue-unused-components-checker": "^1.1.2",
     "vuetify": "^4.4.0",
     "winston": "^3.19.0",
