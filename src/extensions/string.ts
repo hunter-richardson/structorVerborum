@@ -35,14 +35,17 @@ declare global {
 }
 
 String.prototype.chop = function (length: number): string {
+  //  NOSONAR: I'm doing this on purpose
   return this.slice(0, -1 * length)
 }
 
 String.prototype.compare = function (other: string): SortResult {
+  //  NOSONAR: I'm doing this on purpose
   return Math.sign(new Intl.Collator().compare(`${this}`, other)) as SortResult
 }
 
 Object.defineProperty(String.prototype, 'empty', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): boolean {
     return this.length === 0
@@ -50,6 +53,7 @@ Object.defineProperty(String.prototype, 'empty', {
 })
 
 Object.defineProperty(String.prototype, 'lowercase', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): string {
     return this.toLowerCase()
@@ -57,6 +61,7 @@ Object.defineProperty(String.prototype, 'lowercase', {
 })
 
 Object.defineProperty(String.prototype, 'uppercase', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): string {
     return this.toUpperCase()
@@ -64,6 +69,7 @@ Object.defineProperty(String.prototype, 'uppercase', {
 })
 
 Object.defineProperty(String.prototype, 'capitalized', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): string {
     if (this.empty) return ''
@@ -72,6 +78,7 @@ Object.defineProperty(String.prototype, 'capitalized', {
 })
 
 Object.defineProperty(String.prototype, 'isCapitalized', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): boolean {
     return !this.empty && this[0] !== this[0].lowercase
@@ -79,6 +86,7 @@ Object.defineProperty(String.prototype, 'isCapitalized', {
 })
 
 Object.defineProperty(String.prototype, 'startsWithConsonant', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): boolean {
     if (this.empty) return false
@@ -90,6 +98,7 @@ Object.defineProperty(String.prototype, 'startsWithConsonant', {
 })
 
 Object.defineProperty(String.prototype, 'startsWithVowel', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): boolean {
     return !this.empty && !this.startsWithConsonant
@@ -97,6 +106,7 @@ Object.defineProperty(String.prototype, 'startsWithVowel', {
 })
 
 Object.defineProperty(String.prototype, 'removeMacra', {
+  //  NOSONAR: I'm doing this on purpose
   configurable: true,
   get: function (): string {
     if ([...this].intersection(Object.values(macra)).any) {

@@ -21,3 +21,5 @@ if [ -z "$(command ls -A ${invenienda})" ]; then
   builtin echo 'Via inventa sed inanist'
   builtin exit 1
 fi
+
+builtin unset filum invenienda
