@@ -1,7 +1,6 @@
 {
   "$schema": "https://typedoc.org/schema.json",
   "plugin": [
-    "@8hobbies/typedoc-plugin-404",
     "typedoc-github-wiki-theme",
     "typedoc-plugin-mdn-links",
     "typedoc-plugin-markdown",

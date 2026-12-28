@@ -11,6 +11,8 @@ permissions:
     build: true
     skills: true
 
+  vue-router:
+    skills: true
 overrides:
   eslint-plugin-no-barrel-files@2.3.0>minimatch: 11.0.9
   "@vue/language-core@2.2.12>minimatch": 11.0.9

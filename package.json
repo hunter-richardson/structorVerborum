@@ -17,7 +17,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.15.1",
       "onFail": "download"
     },
     "packageManager": {
@@ -28,7 +28,6 @@
   },
   "type": "module",
   "devDependencies": {
-    "@8hobbies/typedoc-plugin-404": "^3.2.1",
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
     "@eslint/markdown": "^8.0.3",
     "@f3ve/vue-markdown-it": "^0.2.3",
