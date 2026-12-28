@@ -74,7 +74,7 @@
     "jiti": "^2.7.0",
     "js-roman-numerals": "^1.1.0",
     "js-yaml": "^5.6.1",
-    "jsdom": "31.0.1",
+    "jsdom": "31.3.0",
     "knip": "^6.59.0",
     "lint-staged": "^17.7.1",
     "lodash.isequalwith": "^4.4.0",
