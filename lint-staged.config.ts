@@ -18,7 +18,7 @@ const lineatori: string[] = [
   'prettier --write ./.oxlintrc.json'
 ]
 
-const insigniendo: string[] = ['npx tsx ./src/scriptura/insignia.ts']
+const insigniendo: string[] = ['pnpm tsx ./src/scriptura/insignia.ts']
 
 export default defineConfig(((fila: string[]) => {
   return [
