@@ -22,7 +22,7 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.21.0",
+      "version": "12.31.0",
       "onFail": "download"
     }
   },
@@ -121,8 +121,8 @@
   },
   "dependencies": {
     "@enormora/fire-and-forget": "^0.0.4",
-    "oxlint": "^1.99.0",
-    "vue-draggable-next": "^2.3.0"
+    "vue-draggable-next": "^2.3.0",
+    "oxlint": "^1.99.0"
   },
   "sideEffects": [
     "src/extensions/array.ts",
