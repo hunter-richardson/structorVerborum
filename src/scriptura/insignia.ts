@@ -92,7 +92,7 @@ function via({ locus, res }: { locus: string; res?: Res }): Securus {
 }
 
 function opus(nomen: string): Securus {
-  return via({ locus: `${opera}/${nomen}.yml` })
+  return via({ locus: `${repositorium}/${opera}/${nomen}.yml` })
 } //  https://github.com/hunter-richardson/structorVerborum/actions/workflows/${nomen}.yml
 
 function operis(nomen: string): Securus {
