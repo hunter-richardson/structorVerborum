@@ -14,8 +14,7 @@ jobs:
       actions: read
   SonarQube:
     uses: ./.github/workflows/sonarqube.yml
-    secrets:
-      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+    secrets: inherit
     permissions:
       pull-requests: write
       contents: read
