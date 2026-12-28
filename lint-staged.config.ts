@@ -31,7 +31,7 @@ export default defineConfig(((fila: string[]) => {
       .filter(([, scena]) => scena.any)
       .map(([imperium, scena]) => `${imperium} ${scena.join(' ')}`),
     ...(fila.some((filum) => new Path(filum).filename === 'eslint.config.ts') ? lineatori : []),
-    ...(fila.some((filum) => ['README.md', 'insignia.ts'].includes(new Path(filum).basename))
+    ...(fila.some((filum) => ['README.md', 'insignia.ts'].includes(new Path(filum).filename))
       ? insigniendo
       : []),
     'knip --no-config-hints'
