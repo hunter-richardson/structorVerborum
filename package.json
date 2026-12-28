@@ -29,7 +29,7 @@
   "type": "module",
   "devDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
-    "@eslint/markdown": "^8.0.3",
+    "@eslint/markdown": "^9.1.0",
     "@f3ve/vue-markdown-it": "^0.2.3",
     "@itoxiq/vue-tsc-files": "^1.2.0",
     "@neoncitylights/sets": "^1.1.0",
